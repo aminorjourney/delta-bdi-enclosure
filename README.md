@@ -32,6 +32,16 @@ If the box will live outside, print the body and lid in ASA-CF or another hard-w
 - 2.4 GHz SMA antenna
 - USB-C cable and a power source that survives a power cut (see the delta_bdi README)
 
+## Photos
+
+![Closed, with the antenna fitted and the mounting tab on top](images/closed-side.jpg)
+
+![The lid, screwed down](images/closed-lid.jpg)
+
+![The TPU grommet sealing the USB cable entry](images/cable-grommet.jpg)
+
+![The TPU gasket seated in the lid](images/lid-gasket.jpg)
+
 ## Licence
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you can share and adapt it, including commercially, as long as you credit me. See [LICENSE](LICENSE).
