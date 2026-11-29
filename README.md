@@ -32,10 +32,6 @@ If the box will live outside, print the body and lid in ASA-CF or another hard-w
 - 2.4 GHz SMA antenna
 - USB-C cable and a power source that survives a power cut (see the delta_bdi README)
 
-## Assembly
-
-Print the parts, put the board in and clip it in place. Mount the box to whatever suits your setup.
-
 ## Licence
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you can share and adapt it, including commercially, as long as you credit me. See [LICENSE](LICENSE).
